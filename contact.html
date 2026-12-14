@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Student Portfolio - พิมพ์ชนก ใจดี</title>
+  <meta name="description" content="ช่องทางติดต่อและแบบฟอร์มส่งข้อความ">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Prompt', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#fff1f5', 100: '#ffe4ec', 200: '#fecdd9', 300: '#fda4bb',
+              400: '#fb7099', 500: '#f43f7a', 600: '#e11d63', 700: '#be1250'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- รูปสำรองอัตโนมัติ: ถ้ารูปใดโหลดไม่ขึ้น จะแสดงภาพพื้นหลังสีชมพูแทน (ไม่ต้องแก้ไข) -->
+  <script>
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe4ec"/><stop offset="1" stop-color="#fda4bb"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><text x="400" y="310" font-size="32" text-anchor="middle" fill="#be1250" font-family="sans-serif">รูปภาพตัวอย่าง</text></svg>'
+        );
+      }
+    }, true);
+  </script>
+</head>
+
+<body class="bg-gradient-to-b from-brand-50 via-white to-white text-slate-700 font-sans antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-brand-100">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 font-bold text-brand-600 text-lg">
+        <span class="w-9 h-9 rounded-full bg-brand-500 text-white flex items-center justify-center text-sm">พ</span>
+        <span>Pimchanok<span class="text-slate-400 font-light"> Portfolio</span></span>
+      </a>
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="index.html" class="text-slate-600 hover:text-brand-600 transition">หน้าแรก</a></li>
+        <li><a href="about.html" class="text-slate-600 hover:text-brand-600 transition">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-slate-600 hover:text-brand-600 transition">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-slate-600 hover:text-brand-600 transition">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="text-brand-600 font-semibold border-b-2 border-brand-500 pb-1">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-600 hover:bg-brand-50" aria-label="เปิดเมนู" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-brand-100 bg-white">
+      <ul class="px-4 py-3 space-y-1 text-sm">
+        <li><a href="index.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 rounded-lg bg-brand-50 text-brand-600 font-semibold">ติดต่อ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-12">
+    <!-- ===================== หัวเรื่อง ===================== -->
+    <section class="text-center">
+      <p class="text-brand-500 font-medium text-sm tracking-wide">CONTACT</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-800 mt-1">ติดต่อฉัน</h1>
+      <p class="text-slate-500 mt-2">ยินดีตอบทุกคำถามจากคณะกรรมการและผู้สนใจ</p>
+    </section>
+
+    <section class="mt-12 grid lg:grid-cols-2 gap-10">
+
+      <!-- ===================== ช่องทางติดต่อ ===================== -->
+      <div>
+        <h2 class="text-2xl font-bold text-slate-800">ช่องทางการติดต่อ</h2>
+        <!-- แก้ไขอีเมล เบอร์โทร Line และ Instagram ของคุณตรงนี้ -->
+        <ul class="mt-5 space-y-3">
+          <li class="flex items-center gap-4 bg-white rounded-2xl border border-brand-100 p-4 shadow-sm">
+            <span class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-xl">✉️</span>
+            <div><p class="text-xs text-slate-500">อีเมล</p><a href="mailto:pimchanok.jaidee@email.com" class="font-semibold text-slate-800 hover:text-brand-600">pimchanok.jaidee@email.com</a></div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-2xl border border-brand-100 p-4 shadow-sm">
+            <span class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-xl">📞</span>
+            <div><p class="text-xs text-slate-500">เบอร์โทรศัพท์</p><a href="tel:0812345678" class="font-semibold text-slate-800 hover:text-brand-600">081-234-5678</a></div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-2xl border border-brand-100 p-4 shadow-sm">
+            <span class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-xl">💬</span>
+            <div><p class="text-xs text-slate-500">Line ID</p><p class="font-semibold text-slate-800">@pimchanok.jd</p></div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-2xl border border-brand-100 p-4 shadow-sm">
+            <span class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-xl">📷</span>
+            <div><p class="text-xs text-slate-500">Instagram</p><a href="https://instagram.com/" target="_blank" rel="noopener" class="font-semibold text-slate-800 hover:text-brand-600">@pimchanok.jd</a></div>
+          </li>
+        </ul>
+
+        <div class="mt-6 flex items-center gap-5 bg-white rounded-2xl border border-brand-100 p-5 shadow-sm">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png (รูปนี้เป็น QR ตัวอย่างที่สร้างจากเว็บ qrserver.com) -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&color=be1250&data=https%3A%2F%2Fline.me%2Fti%2Fp%2Fpimchanok.jd" alt="QR Code Line" class="w-32 h-32 aspect-square object-cover rounded-xl border border-brand-100">
+          <div>
+            <p class="font-semibold text-slate-800">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+            <p class="text-sm text-slate-500 mt-1">ใช้กล้องมือถือสแกน QR Code เพื่อติดต่อได้ทันที</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================== ฟอร์มส่งข้อความ ===================== -->
+      <div class="bg-white rounded-3xl border border-brand-100 shadow-lg p-6 sm:p-8">
+        <h2 class="text-2xl font-bold text-slate-800">ส่งข้อความถึงฉัน</h2>
+        <p class="text-sm text-slate-500 mt-1">กรอกข้อมูลด้านล่าง แล้วกดส่งข้อความ</p>
+
+        <!--
+          หมายเหตุ: ฟอร์มนี้เป็นเดโม (ยังไม่ส่งอีเมลจริง)
+          หากต้องการให้ส่งถึงอีเมลจริง ให้สมัครบริการเช่น Formspree แล้วเปลี่ยนเป็น
+          <form action="https://formspree.io/f/xxxxxxx" method="POST"> และลบโค้ด preventDefault ด้านล่างออก
+        -->
+        <form id="contactForm" class="mt-6 space-y-4" novalidate>
+          <div>
+            <label for="name" class="block text-sm font-medium text-slate-700 mb-1">ชื่อ</label>
+            <input id="name" name="name" type="text" required placeholder="ชื่อ-นามสกุลของคุณ" class="w-full rounded-xl border border-brand-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-300 focus:border-brand-400">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-slate-700 mb-1">อีเมล</label>
+            <input id="email" name="email" type="email" required placeholder="example@email.com" class="w-full rounded-xl border border-brand-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-300 focus:border-brand-400">
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-slate-700 mb-1">ข้อความ</label>
+            <textarea id="message" name="message" rows="5" required placeholder="พิมพ์ข้อความของคุณที่นี่..." class="w-full rounded-xl border border-brand-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-300 focus:border-brand-400 resize-none"></textarea>
+          </div>
+          <p id="formError" class="hidden text-sm text-brand-700">กรุณากรอกข้อมูลให้ครบถ้วนและตรวจสอบรูปแบบอีเมล</p>
+          <button type="submit" class="w-full py-3 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-medium shadow-lg shadow-brand-200 transition">ส่งข้อความ</button>
+        </form>
+
+        <div id="formSuccess" class="hidden mt-6 rounded-2xl bg-brand-50 border border-brand-200 p-5 text-center">
+          <p class="text-3xl">💌</p>
+          <p class="mt-2 font-semibold text-slate-800">ส่งข้อความเรียบร้อยแล้ว</p>
+          <p class="text-sm text-slate-500 mt-1">ขอบคุณที่ติดต่อมา ฉันจะตอบกลับโดยเร็วที่สุด</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="mt-20 bg-brand-100/60 border-t border-brand-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid gap-8 md:grid-cols-3 text-sm">
+      <div>
+        <p class="font-bold text-brand-600 text-lg">Pimchanok Portfolio</p>
+        <p class="mt-2 text-slate-600 leading-relaxed">Portfolio นักเรียนมัธยมปลาย สำหรับยื่นสมัครเข้าศึกษาต่อระดับมหาวิทยาลัย รอบ Portfolio (TCAS)</p>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-800">เมนูลัด</p>
+        <ul class="mt-2 space-y-1 text-slate-600">
+          <li><a href="index.html" class="hover:text-brand-600">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-brand-600">ประวัติส่วนตัว</a></li>
+          <li><a href="projects.html" class="hover:text-brand-600">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-brand-600">กิจกรรม &amp; เกียรติบัตร</a></li>
+          <li><a href="contact.html" class="hover:text-brand-600">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-800">ติดต่อ</p>
+        <ul class="mt-2 space-y-1 text-slate-600">
+          <li>✉️ pimchanok.jaidee@email.com</li>
+          <li>📞 081-234-5678</li>
+          <li>📷 @pimchanok.jd</li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-xs text-slate-500 pb-6">© 2026 พิมพ์ชนก ใจดี. สงวนลิขสิทธิ์.</div>
+  </footer>
+
+  <script>
+    // ---------- เมนูมือถือ ----------
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+
+    // ---------- ฟอร์มติดต่อ (เดโม) ----------
+    const form = document.getElementById('contactForm');
+    const err = document.getElementById('formError');
+    const ok = document.getElementById('formSuccess');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const msg = form.message.value.trim();
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!name || !msg || !emailOk) {
+        err.classList.remove('hidden');
+        return;
+      }
+      err.classList.add('hidden');
+      form.reset();
+      form.classList.add('hidden');
+      ok.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>

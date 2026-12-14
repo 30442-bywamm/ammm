@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก | Student Portfolio - บุณยวีร์ เด่นชัย</title>
+  <meta name="description" content="Portfolio นักเรียนมัธยมปลาย สำหรับยื่นสมัครเข้ามหาวิทยาลัย รอบ Portfolio (TCAS)">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Prompt', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#fff1f5', 100: '#ffe4ec', 200: '#fecdd9', 300: '#fda4bb',
+              400: '#fb7099', 500: '#f43f7a', 600: '#e11d63', 700: '#be1250'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- รูปสำรองอัตโนมัติ: ถ้ารูปใดโหลดไม่ขึ้น จะแสดงภาพพื้นหลังสีชมพูแทน (ไม่ต้องแก้ไข) -->
+  <script>
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe4ec"/><stop offset="1" stop-color="#fda4bb"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><text x="400" y="310" font-size="32" text-anchor="middle" fill="#be1250" font-family="sans-serif">รูปภาพตัวอย่าง</text></svg>'
+        );
+      }
+    }, true);
+  </script>
+</head>
+
+<body class="bg-gradient-to-b from-brand-50 via-white to-white text-slate-700 font-sans antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-brand-100">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 font-bold text-brand-600 text-lg">
+        <span class="w-9 h-9 rounded-full bg-brand-500 text-white flex items-center justify-center text-sm">&nbsp;B</span>
+        <span>Boonyawee<span class="text-slate-400 font-light"> Portfolio</span></span>
+      </a>
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="index.html" class="text-brand-600 font-semibold border-b-2 border-brand-500 pb-1">หน้าแรก</a></li>
+        <li><a href="about.html" class="text-slate-600 hover:text-brand-600 transition">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-slate-600 hover:text-brand-600 transition">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-slate-600 hover:text-brand-600 transition">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="text-slate-600 hover:text-brand-600 transition">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-600 hover:bg-brand-50" aria-label="เปิดเมนู" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-brand-100 bg-white">
+      <ul class="px-4 py-3 space-y-1 text-sm">
+        <li><a href="index.html" class="block px-3 py-2 rounded-lg bg-brand-50 text-brand-600 font-semibold">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ติดต่อ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-16 md:pt-20 md:pb-24 grid md:grid-cols-2 gap-12 items-center">
+      <div class="order-2 md:order-1 text-center md:text-left">
+        <p class="inline-block px-4 py-1 rounded-full bg-brand-100 text-brand-700 text-sm font-medium mb-4">Portfolio สำหรับ TCAS รอบ 1</p>
+        <p class="text-slate-500 text-lg">สวัสดี ฉันคือ</p>
+        <!-- แก้ไขชื่อ-นามสกุลของคุณตรงนี้ -->
+        <h1 class="text-4xl sm:text-5xl font-bold text-slate-800 mt-1 leading-tight"> <span class="text-brand-500">บุณยวีร์ เด่นชัย</span></h1>
+        <!-- แก้ไขชื่อโรงเรียนและระดับชั้นตรงนี้ -->
+        <p class="mt-4 text-slate-600">นักเรียนชั้นมัธยมศึกษาปีที่ 5 แผนการเรียน IEP<br>
+        โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+        <!-- แก้ไขคณะ/สาขาเป้าหมายตรงนี้ -->
+        <div class="mt-5 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-brand-200 shadow-sm text-sm">
+          <span class="text-brand-500">🎯</span>
+          <span>เป้าหมาย: <strong class="text-slate-800">คณะมนุษย์ศาสตร์และสังคมศาสตร์ สาขาภาษาอังกฤษ</strong></span>
+        </div>
+        <p class="mt-5 text-slate-500 leading-relaxed max-w-xl mx-auto md:mx-0">
+          หลงใหลในการแก้ปัญหาด้วยเทคโนโลยี ชอบเรียนรู้สิ่งใหม่ และเชื่อว่าการลงมือทำคือครูที่ดีที่สุด
+          เว็บไซต์นี้รวบรวมผลงาน กิจกรรม และเกียรติบัตรตลอดช่วงมัธยมปลายของฉัน
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center md:justify-start gap-3">
+          <a href="projects.html" class="px-6 py-3 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-medium shadow-lg shadow-brand-200 transition">ดูผลงานของฉัน</a>
+          <a href="contact.html" class="px-6 py-3 rounded-full bg-white border border-brand-300 text-brand-600 hover:bg-brand-50 font-medium transition">ติดต่อฉัน</a>
+        </div>
+        <dl class="mt-10 grid grid-cols-3 gap-4 max-w-md mx-auto md:mx-0">
+          <div class="bg-white rounded-2xl border border-brand-100 py-3"><dt class="text-xs text-slate-500">GPAX</dt><dd class="text-xl font-bold text-brand-600">3.60</dd></div>
+          <div class="bg-white rounded-2xl border border-brand-100 py-3"><dt class="text-xs text-slate-500">ผลงาน</dt><dd class="text-xl font-bold text-brand-600">4+ ชิ้น</dd>
+          </div>
+          <div class="bg-white rounded-2xl border border-brand-100 py-3"><dt class="text-xs text-slate-500">เกียรติบัตร</dt><dd class="text-xl font-bold text-brand-600">4+ ใบ</dd></div>
+        </dl>
+      </div>
+
+      <div class="order-1 md:order-2 flex justify-center">
+        <div class="relative w-72 sm:w-96">
+          <div class="absolute -inset-4 bg-brand-200 rounded-[2.5rem] rotate-3"></div>
+          <div class="absolute -inset-4 bg-brand-100 rounded-[2.5rem] -rotate-3"></div>
+          <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+          <img src="image/S__159383557_0.jpg" alt="รูปโปรไฟล์นักเรียน" class="relative w-full aspect-square object-cover rounded-[2rem] shadow-xl">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ผลงานเด่น ===================== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-8">
+      <div class="text-center mb-10">
+        <p class="text-brand-500 font-medium text-sm tracking-wide">FEATURED WORKS</p>
+        <h2 class="text-3xl font-bold text-slate-800 mt-1">ผลงานเด่น</h2>
+        <p class="text-slate-500 mt-2">3 ชิ้นงานที่ภูมิใจนำเสนอที่สุด</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <!-- ผลงานเด่นชิ้นที่ 1 -->
+        <a href="projects.html" class="group bg-white rounded-2xl overflow-hidden border border-brand-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="overflow-hidden">
+            <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 1: images/project-1.jpg -->
+            <img src="image/S__159383562_0.jpg" alt="โครงงานวิทยาศาสตร์" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5">
+            <p><strong>โครงงานวิทยาศาสตร์ </strong></p>
+            
+            <p class="mt-2 text-sm text-slate-500">ศึกษาเรื่องคลื่นวิชาฟิสิกส์</p>
+<p><strong><br>
+            </strong></p>
+          </div>
+        </a>
+
+        <!-- ผลงานเด่นชิ้นที่ 2 -->
+        <a href="projects.html" class="group bg-white rounded-2xl overflow-hidden border border-brand-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="overflow-hidden">
+            <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 2: images/project-2.jpg -->
+            <img src="image/S__159383561_0.jpg" alt="แอปพลิเคชัน" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5">
+            
+            <h3 class="mt-3 font-semibold text-slate-800 group-hover:text-brand-600 transition">จิตอาสาในห้องเรียน</h3>
+            <p class="mt-2 text-sm text-slate-500">ช่วยกันรักาาความสะอาด</p>
+          </div>
+        </a>
+
+        <!-- ผลงานเด่นชิ้นที่ 3 -->
+        <a href="projects.html" class="group bg-white rounded-2xl overflow-hidden border border-brand-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="overflow-hidden">
+            <!-- เปลี่ยนเป็นรูปหน้าปกผลงานเด่นชิ้นที่ 3: images/project-3.jpg -->
+            <img src="image/S__159383560_0.jpg" alt="ผลงานศิลปะ" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5">
+            
+            <h3 class="mt-3 font-semibold text-slate-800 group-hover:text-brand-600 transition">แข่งกีฬาสีที่โรงเรียน</h3>
+            <p class="mt-2 text-sm text-slate-500">ได้รางวัลหลายเหรียญ</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="projects.html" class="inline-flex items-center gap-2 text-brand-600 font-medium hover:gap-3 transition-all">ดูผลงานทั้งหมด <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="mt-20 bg-brand-100/60 border-t border-brand-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid gap-8 md:grid-cols-3 text-sm">
+      <div>
+        <p class="font-bold text-brand-600 text-lg">Boonyawee Portfolio</p>
+        <p class="mt-2 text-slate-600 leading-relaxed">Portfolio นักเรียนมัธยมปลาย สำหรับยื่นสมัครเข้าศึกษาต่อระดับมหาวิทยาลัย รอบ Portfolio (TCAS)</p>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-800">เมนูลัด</p>
+        <ul class="mt-2 space-y-1 text-slate-600">
+          <li><a href="index.html" class="hover:text-brand-600">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-brand-600">ประวัติส่วนตัว</a></li>
+          <li><a href="projects.html" class="hover:text-brand-600">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-brand-600">กิจกรรม &amp; เกียรติบัตร</a></li>
+          <li><a href="contact.html" class="hover:text-brand-600">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-800">ติดต่อ</p>
+        <ul class="mt-2 space-y-1 text-slate-600">
+          <li>✉️ bxxnyawee18@gmai.com</li>
+          <li>📞 092-631-1387</li>
+          <li>&nbsp;&nbsp;</li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-xs text-slate-500 pb-6">© 2026 บุณยวีร์ เด่นชัย. สงวนลิขสิทธิ์.</div>
+  </footer>
+
+  <script>
+    // เปิด-ปิดเมนูมือถือ
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>

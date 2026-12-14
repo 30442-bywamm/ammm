@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>กิจกรรมและเกียรติบัตร | Student Portfolio - พิมพ์ชนก ใจดี</title>
+  <meta name="description" content="แกลเลอรีกิจกรรม ค่ายวิชาการ จิตอาสา และเกียรติบัตร">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Prompt', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#fff1f5', 100: '#ffe4ec', 200: '#fecdd9', 300: '#fda4bb',
+              400: '#fb7099', 500: '#f43f7a', 600: '#e11d63', 700: '#be1250'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- รูปสำรองอัตโนมัติ: ถ้ารูปใดโหลดไม่ขึ้น จะแสดงภาพพื้นหลังสีชมพูแทน (ไม่ต้องแก้ไข) -->
+  <script>
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe4ec"/><stop offset="1" stop-color="#fda4bb"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><text x="400" y="310" font-size="32" text-anchor="middle" fill="#be1250" font-family="sans-serif">รูปภาพตัวอย่าง</text></svg>'
+        );
+      }
+    }, true);
+  </script>
+</head>
+
+<body class="bg-gradient-to-b from-brand-50 via-white to-white text-slate-700 font-sans antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-brand-100">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 font-bold text-brand-600 text-lg">
+        <span class="w-9 h-9 rounded-full bg-brand-500 text-white flex items-center justify-center text-sm">พ</span>
+        <span>Pimchanok<span class="text-slate-400 font-light"> Portfolio</span></span>
+      </a>
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="index.html" class="text-slate-600 hover:text-brand-600 transition">หน้าแรก</a></li>
+        <li><a href="about.html" class="text-slate-600 hover:text-brand-600 transition">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-slate-600 hover:text-brand-600 transition">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-brand-600 font-semibold border-b-2 border-brand-500 pb-1">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="text-slate-600 hover:text-brand-600 transition">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-600 hover:bg-brand-50" aria-label="เปิดเมนู" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-brand-100 bg-white">
+      <ul class="px-4 py-3 space-y-1 text-sm">
+        <li><a href="index.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-3 py-2 rounded-lg bg-brand-50 text-brand-600 font-semibold">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-brand-50">ติดต่อ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-12">
+    <!-- ===================== หัวเรื่อง ===================== -->
+    <section class="text-center">
+      <p class="text-brand-500 font-medium text-sm tracking-wide">ACTIVITIES &amp; CERTIFICATES</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-800 mt-1">กิจกรรมและเกียรติบัตร</h1>
+      <p class="text-slate-500 mt-2">คลิกที่รูปเพื่อขยายดูภาพขนาดใหญ่</p>
+    </section>
+
+    <!-- ===================== แกลเลอรีกิจกรรม ===================== -->
+    <section class="mt-12">
+      <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2"><span>📸</span> แกลเลอรีกิจกรรม</h2>
+      <p class="text-slate-500 text-sm mt-1">ค่ายวิชาการ จิตอาสา และกิจกรรมต่างๆ ที่เข้าร่วม</p>
+
+      <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
+        <figure class="group relative overflow-hidden rounded-2xl shadow-sm border border-brand-100 bg-white">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity-1.jpg (แก้คำบรรยายที่ data-caption ด้วย) -->
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ" data-lightbox="gallery" data-caption="ค่ายวิชาการวิทยาศาสตร์ ปี 2567" class="w-full aspect-[4/3] object-cover cursor-zoom-in group-hover:scale-105 transition duration-500">
+          <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 text-white text-sm">ค่ายวิชาการวิทยาศาสตร์</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-sm border border-brand-100 bg-white">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity-2.jpg -->
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมจิตอาสา" loading="lazy" data-lightbox="gallery" data-caption="กิจกรรมจิตอาสา สอนน้องอ่านหนังสือ" class="w-full aspect-[4/3] object-cover cursor-zoom-in group-hover:scale-105 transition duration-500">
+          <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 text-white text-sm">จิตอาสาสอนน้องอ่านหนังสือ</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-sm border border-brand-100 bg-white">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity-3.jpg -->
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="การทำงานเป็นทีม" loading="lazy" data-lightbox="gallery" data-caption="ประชุมวางแผนโครงการร่วมกับทีมงาน" class="w-full aspect-[4/3] object-cover cursor-zoom-in group-hover:scale-105 transition duration-500">
+          <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 text-white text-sm">ประชุมวางแผนโครงการ</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-sm border border-brand-100 bg-white">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity-4.jpg -->
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมในห้องเรียน" loading="lazy" data-lightbox="gallery" data-caption="กิจกรรมแลกเปลี่ยนเรียนรู้ในห้องเรียน" class="w-full aspect-[4/3] object-cover cursor-zoom-in group-hover:scale-105 transition duration-500">
+          <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 text-white text-sm">กิจกรรมแลกเปลี่ยนเรียนรู้</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-sm border border-brand-100 bg-white">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5: images/activity-5.jpg -->
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="ฟังบรรยายพิเศษ" loading="lazy" data-lightbox="gallery" data-caption="ฟังบรรยายพิเศษที่มหาวิทยาลัย (Open House)" class="w-full aspect-[4/3] object-cover cursor-zoom-in group-hover:scale-105 transition duration-500">
+          <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 text-white text-sm">Open House มหาวิทยาลัย</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-sm border border-brand-100 bg-white">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6: images/activity-6.jpg -->
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80" alt="การแข่งขันเขียนเรียงความ" loading="lazy" data-lightbox="gallery" data-caption="การแข่งขันเขียนเรียงความภาษาอังกฤษ" class="w-full aspect-[4/3] object-cover cursor-zoom-in group-hover:scale-105 transition duration-500">
+          <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/70 to-transparent p-3 text-white text-sm">แข่งเขียนเรียงความ</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== เกียรติบัตร ===================== -->
+    <section class="mt-16">
+      <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2"><span>🏅</span> เกียรติบัตรและรางวัล</h2>
+      <p class="text-slate-500 text-sm mt-1">รวมเกียรติบัตรที่ได้รับตลอดช่วงมัธยมปลาย</p>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+        <div class="group bg-white rounded-2xl border border-brand-100 shadow-sm hover:shadow-lg p-3 transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 1: images/cert-1.jpg (แก้ชื่อเกียรติบัตรที่หัวข้อ h3 และ data-caption ด้วย) -->
+          <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 1" loading="lazy" data-lightbox="cert" data-caption="เกียรติบัตรชนะเลิศ โครงงานวิทยาศาสตร์ระดับภาค ปี 2567" class="w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in">
+          <h3 class="mt-3 px-1 font-semibold text-slate-800 text-sm">ชนะเลิศ โครงงานวิทยาศาสตร์ระดับภาค</h3>
+          <p class="px-1 pb-1 text-xs text-slate-500">ปี 2567</p>
+        </div>
+
+        <div class="group bg-white rounded-2xl border border-brand-100 shadow-sm hover:shadow-lg p-3 transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 2: images/cert-2.jpg -->
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 2" loading="lazy" data-lightbox="cert" data-caption="เกียรติบัตรรองชนะเลิศอันดับ 1 การแข่งขันพัฒนาแอปพลิเคชัน" class="w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in">
+          <h3 class="mt-3 px-1 font-semibold text-slate-800 text-sm">รองชนะเลิศอันดับ 1 การแข่งขันพัฒนาแอป</h3>
+          <p class="px-1 pb-1 text-xs text-slate-500">ปี 2567</p>
+        </div>
+
+        <div class="group bg-white rounded-2xl border border-brand-100 shadow-sm hover:shadow-lg p-3 transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 3: images/cert-3.jpg -->
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 3" loading="lazy" data-lightbox="cert" data-caption="เกียรติบัตรผ่านการอบรมเชิงปฏิบัติการ Python เบื้องต้น" class="w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in">
+          <h3 class="mt-3 px-1 font-semibold text-slate-800 text-sm">ผ่านการอบรม Python เบื้องต้น</h3>
+          <p class="px-1 pb-1 text-xs text-slate-500">ปี 2566</p>
+        </div>
+
+        <div class="group bg-white rounded-2xl border border-brand-100 shadow-sm hover:shadow-lg p-3 transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 4: images/cert-4.jpg -->
+          <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 4" loading="lazy" data-lightbox="cert" data-caption="เกียรติบัตรเหรียญทอง การแข่งขันตอบปัญหาคณิตศาสตร์" class="w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in">
+          <h3 class="mt-3 px-1 font-semibold text-slate-800 text-sm">เหรียญทอง ตอบปัญหาคณิตศาสตร์</h3>
+          <p class="px-1 pb-1 text-xs text-slate-500">ปี 2566</p>
+        </div>
+
+        <div class="group bg-white rounded-2xl border border-brand-100 shadow-sm hover:shadow-lg p-3 transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 5: images/cert-5.jpg -->
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 5" loading="lazy" data-lightbox="cert" data-caption="เกียรติบัตรจิตอาสาพัฒนาชุมชน รวม 60 ชั่วโมง" class="w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in">
+          <h3 class="mt-3 px-1 font-semibold text-slate-800 text-sm">จิตอาสาพัฒนาชุมชน 60 ชั่วโมง</h3>
+          <p class="px-1 pb-1 text-xs text-slate-500">ปี 2566</p>
+        </div>
+
+        <div class="group bg-white rounded-2xl border border-brand-100 shadow-sm hover:shadow-lg p-3 transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 6: images/cert-6.jpg -->
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 6" loading="lazy" data-lightbox="cert" data-caption="เกียรติบัตรผลการสอบ IELTS Academic 6.5" class="w-full aspect-[4/3] object-cover rounded-xl cursor-zoom-in">
+          <h3 class="mt-3 px-1 font-semibold text-slate-800 text-sm">ผลสอบ IELTS Academic 6.5</h3>
+          <p class="px-1 pb-1 text-xs text-slate-500">ปี 2567</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/90 p-4" role="dialog" aria-modal="true">
+    <button id="lbClose" type="button" class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white/10 hover:bg-brand-500 text-white text-2xl" aria-label="ปิด">✕</button>
+    <button id="lbPrev" type="button" class="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-brand-500 text-white text-3xl leading-none" aria-label="ก่อนหน้า">‹</button>
+    <figure class="max-w-5xl w-full">
+      <!-- รูปขยายจะดึงมาจากรูปที่คลิกโดยอัตโนมัติ ไม่ต้องแก้ไขตรงนี้ -->
+      <img id="lbImg" src="" alt="" class="max-h-[78vh] w-auto max-w-full mx-auto rounded-xl object-contain">
+      <figcaption id="lbCap" class="text-center text-white/90 mt-4 text-sm"></figcaption>
+    </figure>
+    <button id="lbNext" type="button" class="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-brand-500 text-white text-3xl leading-none" aria-label="ถัดไป">›</button>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="mt-20 bg-brand-100/60 border-t border-brand-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid gap-8 md:grid-cols-3 text-sm">
+      <div>
+        <p class="font-bold text-brand-600 text-lg">Pimchanok Portfolio</p>
+        <p class="mt-2 text-slate-600 leading-relaxed">Portfolio นักเรียนมัธยมปลาย สำหรับยื่นสมัครเข้าศึกษาต่อระดับมหาวิทยาลัย รอบ Portfolio (TCAS)</p>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-800">เมนูลัด</p>
+        <ul class="mt-2 space-y-1 text-slate-600">
+          <li><a href="index.html" class="hover:text-brand-600">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-brand-600">ประวัติส่วนตัว</a></li>
+          <li><a href="projects.html" class="hover:text-brand-600">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-brand-600">กิจกรรม &amp; เกียรติบัตร</a></li>
+          <li><a href="contact.html" class="hover:text-brand-600">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-800">ติดต่อ</p>
+        <ul class="mt-2 space-y-1 text-slate-600">
+          <li>✉️ pimchanok.jaidee@email.com</li>
+          <li>📞 081-234-5678</li>
+          <li>📷 @pimchanok.jd</li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-xs text-slate-500 pb-6">© 2026 พิมพ์ชนก ใจดี. สงวนลิขสิทธิ์.</div>
+  </footer>
+
+  <script>
+    // ---------- เมนูมือถือ ----------
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+
+    // ---------- Lightbox ขยายรูป (ใช้กับทุกรูปที่มี data-lightbox) ----------
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    let items = [], idx = 0;
+
+    function render() {
+      const el = items[idx];
+      lbImg.src = el.src.replace(/w=\d+/, 'w=1600');
+      lbImg.alt = el.alt;
+      lbCap.textContent = el.dataset.caption || el.alt;
+    }
+    function openLb(el) {
+      items = Array.from(document.querySelectorAll('img[data-lightbox="' + el.dataset.lightbox + '"]'));
+      idx = items.indexOf(el);
+      render();
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+    function closeLb() {
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+    function step(d) { idx = (idx + d + items.length) % items.length; render(); }
+
+    document.addEventListener('click', e => {
+      const t = e.target.closest('img[data-lightbox]');
+      if (t) openLb(t);
+    });
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', () => step(-1));
+    document.getElementById('lbNext').addEventListener('click', () => step(1));
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => {
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'ArrowRight') step(1);
+    });
+  </script>
+</body>
+</html>
